@@ -1,6 +1,11 @@
 # Subnautica Wiki GX
 
-Projeto Spring Boot para catálogo colaborativo de itens de Subnautica desenvolvido por Benedito Teixeira e Luis Felipe Broad.
+Autores:
+
+- Benedito Teixeira de Lima Neto
+- Luis Felipe Broad
+
+- Projeto Spring Boot para catálogo colaborativo de itens de Subnautica desenvolvido por Benedito Teixeira e Luis Felipe Broad.
 
 ---
 
